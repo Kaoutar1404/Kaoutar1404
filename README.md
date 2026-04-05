@@ -148,7 +148,7 @@ class SOC_Analyst:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaoutar%20Menacera-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kaoutar-menacera)
 [![Email](https://img.shields.io/badge/Email-Kaoutarmenacera2004@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kaoutarmenacera2004@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-+212%2006%2064%2004%2034%2044-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+212664043444)
+
 
 
 
